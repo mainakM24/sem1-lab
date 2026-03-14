@@ -6,9 +6,9 @@ int fib(int n) {
 }
 
 int main(void) {
-    fibp(0, 1, 6);
-	//    for (int n = 0; n < 10; ++n) {
-	// printf("%d, ", fib(n));
-	//    }
-    return 0;
+  //fibp(0, 1, 6);
+  for (int n = 0; n < 10; ++n) {
+    printf("%d, ", fib(n));
+  }
+  return 0;
 }

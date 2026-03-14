@@ -12,17 +12,17 @@ typedef struct {
 Count vowel_cons_count(char *str) {
     Count cnt = {0, 0};
     for (int i = 0; i < strlen(str); ++i) {
-	char ch = str[i];
-	if (!isalpha(ch)) continue;
-	if (
-	    ch == 'a' || ch == 'e' || 
-	    ch == 'i' || ch == 'o' || 
-	    ch == 'u' ||
-	    ch == 'A' || ch == 'E' || 
-	    ch == 'I' || ch == 'O' || 
-	    ch == 'U'
-	) cnt.vowel++;
-	else cnt.cons++;
+        char ch = str[i];
+        if (!isalpha(ch)) continue;
+        if (
+            ch == 'a' || ch == 'e' || 
+            ch == 'i' || ch == 'o' || 
+            ch == 'u' ||
+            ch == 'A' || ch == 'E' || 
+            ch == 'I' || ch == 'O' || 
+            ch == 'U'
+        ) cnt.vowel++;
+        else cnt.cons++;
     }
     return cnt;
 }
@@ -30,10 +30,10 @@ Count vowel_cons_count(char *str) {
 int main(void) {
     char *str = malloc(SIZE * sizeof(char));
     for (int i = 0; i < SIZE; ++i) {
-	char ch;
-	scanf("%c", &ch);
-	if (ch == '#') break;
-	str[i] = ch;
+        char ch;
+        scanf("%c", &ch);
+        if (ch == '#') break;
+        str[i] = ch;
     }
 
     Count cnt = vowel_cons_count(str);

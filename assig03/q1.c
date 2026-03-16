@@ -46,7 +46,8 @@ int main(void) {
     qsort(ss, i, sizeof(Student), comparator);
 
     while (i > 0) {
-	printf("%s\n", ss[--i].name);
+        --i;
+        printf("%s - %f\n", ss[i].name, ss[i].total);
     }
 
     return 0;
